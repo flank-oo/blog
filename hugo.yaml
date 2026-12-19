@@ -1,0 +1,99 @@
+# ============================================================
+# 博客基础配置 · 弗朗克的日常
+# ============================================================
+baseURL: "https://liuxingh.github.io/frank-blog/"
+title: "弗朗克的日常"
+
+# --- 中文优化 ---
+defaultContentLanguage: zh
+hasCJKLanguage: true
+locale: zh-CN
+
+theme: PaperMod
+
+# --- 站点描述（副标题）---
+params:
+  description: "乱七八糟的的一些记录"
+  author: "弗朗克"
+  # 默认暗黑 + 保留右上角切换按钮（PaperMod 读取 site.Params.*）
+  defaultTheme: dark
+  disableThemeToggle: false
+  # 首页信息卡
+  homeInfoParams:
+    Title: "Hi，我是弗朗克"
+    Content: "乱七八糟的的一些记录。这里存放一些技术折腾笔记与生活碎片。"
+  # 社交图标（按需填写，留空不显示）
+  socialIcons: []
+
+  # --- 列表与文章显示 ---
+  showReadingTime: true
+  showWordCount: true
+  showShareButtons: true
+  showPostNavLinks: true
+  showBreadCrumbs: true
+  showToc: true
+  tocOpenDepth: 1
+  showFullTextinHome: false
+  ShowCodeCopyButtons: true
+
+  # --- 搜索配置（Fuse.js）---
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 1
+    keys: ["title", "permalink", "summary", "content"]
+
+# --- 顶部导航 ---
+menu:
+  main:
+    - name: "首页"
+      url: "/"
+      weight: 10
+    - name: "归档"
+      url: "/archives/"
+      weight: 20
+    - name: "标签"
+      url: "/tags/"
+      weight: 30
+    - name: "搜索"
+      url: "/search/"
+      weight: 40
+    - name: "关于"
+      url: "/about/"
+      weight: 50
+
+# --- 搜索需要 JSON 输出 ---
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+# --- 代码高亮：暗黑 Chroma + 行号（noClasses 必须为 false，主题要求）---
+markup:
+  highlight:
+    noClasses: false
+    style: "dracula"
+    lineNos: true
+    lineNumbersInTable: false
+    hl_inline: false
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block:
+            - ["$$", "$$"]
+          inline:
+            - ["$", "$"]
+
+
+# --- 底部信息 ---
+copyright: "© 2026 弗朗克"
+
+enableRobotsTXT: true

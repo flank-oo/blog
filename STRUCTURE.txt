@@ -1,0 +1,41 @@
+frank-blog/
+├── .github/
+│   └── workflows/
+│       └── hugo.yml              # GitHub Pages 自动化部署（官方方案）
+├── .gitignore                    # 排除 public/ resources/_gen/ .hugo_build.lock 等
+├── .gitmodules                   # PaperMod submodule 记录
+├── hugo.yaml                     # 主配置（暗黑/中文/搜索/公式/导航/高亮）
+├── archetypes/
+│   └── default.md                # 新文章模板（含"网络资料整理"声明）
+├── assets/
+│   └── css/
+│       └── extended/
+│           └── custom.css        # 暗黑配色 / 字体栈 / 代码块质感
+├── layouts/
+│   ├── _partials/                # 新版 PaperMod 覆盖目录
+│   │   ├── extend_head.html      # KaTeX 按需加载（math: true 时）
+│   │   └── comments.html         # Giscus 预留（默认注释关闭）
+│   └── partials/                 # 兼容旧约定，与 _partials 内容相同
+│       ├── extend_head.html
+│       └── comments.html
+├── content/
+│   ├── about.md                  # 关于
+│   ├── archives.md               # 归档（layout: archives）
+│   ├── search.md                 # 搜索（layout: search）
+│   └── posts/                    # 8 篇文章
+│       ├── vscode-cpp-config.md
+│       ├── qt5-static-build.md
+│       ├── go-mod-proxy.md
+│       ├── vscode-server-offline.md
+│       ├── threadpool-parallel-refactor.md
+│       ├── eigen-high-performance.md
+│       ├── matlab-fft-derivation.md
+│       └── ai-note-tool-guide.md
+├── static/
+│   └── images/
+│       ├── qt5-static/           # 29 张操作截图
+│       └── matlab-fft/           # 5 张公式截图
+├── themes/
+│   └── PaperMod/                 # git submodule（v8.0）
+├── public/                       # 构建产物（gitignore）
+└── resources/_gen/               # 资源缓存（gitignore）

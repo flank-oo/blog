@@ -1,0 +1,27 @@
+{{- /*
+  Giscus 评论预留（默认关闭，不影响构建）
+  启用步骤：
+  1. 打开 https://giscus.app/ 用 GitHub 仓库登录生成配置
+  2. 填入下方 data-repo / data-repo-id / data-category-id 三个值
+  3. 删除包裹的 HTML 注释 <!-- --> 即可开启评论
+  4. 在需要评论的文章 front matter 加 comments: true
+  注意：仓库需公开且安装 giscus app；分类建议选 Announcements
+*/ -}}
+
+<!--
+<div class="giscus" style="margin-top: 3rem;"></div>
+<script src="https://giscus.app/client.js"
+        data-repo="liuxingh/frank-blog"
+        data-repo-id="REPO_ID_HERE"
+        data-category="Announcements"
+        data-category-id="CATEGORY_ID_HERE"
+        data-mapping="pathname"
+        data-strict="0"
+        data-reactions-enabled="1"
+        data-emit-metadata="0"
+        data-input-position="bottom"
+        data-theme="preferred_color_scheme"
+        data-lang="zh-CN"
+        crossorigin="anonymous"
+        async></script>
+-->
