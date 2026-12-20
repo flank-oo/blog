@@ -16,7 +16,7 @@ theme: PaperMod
 
 # 首页每页 16 篇，正好 4×4 卡片墙
 pagination:
-  pagerSize: 16
+  pagerSize: 9
   path: "page"
 
 # --- 站点描述（副标题）---

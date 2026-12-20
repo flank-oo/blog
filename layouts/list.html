@@ -69,7 +69,9 @@
 
 <article class="{{ $class }}">
   {{- $isHidden := (.Param "cover.hiddenInList") | default (.Param "cover.hidden") | default false }}
+  {{- if $grid }}<div class="grid-cover-wrap">{{- end }}
   {{- partial "cover.html" (dict "cxt" . "IsSingle" false "isHidden" $isHidden "isFirst" false) }}
+  {{- if $grid }}</div><div class="grid-body">{{- end }}
   <header class="entry-header">
     <h2 class="entry-hint-parent">
       {{- .Title }}
@@ -93,6 +95,7 @@
     {{- partial "post_meta.html" . -}}
   </footer>
   {{- end }}
+  {{- if $grid }}</div>{{- end }}
   <a class="entry-link" aria-label="post link to {{ .Title | plainify }}" href="{{ .Permalink }}"></a>
 </article>
 {{- end }}
