@@ -12,6 +12,10 @@ categories:
   - 工具推荐
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/arxiv-intro.jpg"
+  alt: "arXiv 预印本平台"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。数据以 arXiv 官网 2026 年信息为准。

@@ -13,6 +13,10 @@ categories:
   - 工具教程
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/qgis-map-guide.jpg"
+  alt: "QGIS 地图制作"
+
 ---
 
 > 本文为网络资料整理。

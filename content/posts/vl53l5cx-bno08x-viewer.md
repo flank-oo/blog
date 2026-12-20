@@ -14,6 +14,10 @@ categories:
   - 硬件折腾
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/vl53l5cx-bno08x-viewer.jpg"
+  alt: "VL53L5CX 实时 3D 点云扫描仪"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。项目作者 ferrolho，MIT 许可。

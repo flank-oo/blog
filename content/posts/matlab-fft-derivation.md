@@ -13,6 +13,10 @@ categories:
 showToc: true
 math: true
 TocOpen: false
+cover:
+  image: "images/covers/matlab-fft-derivation.jpg"
+  alt: "FFT 数学推导"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。

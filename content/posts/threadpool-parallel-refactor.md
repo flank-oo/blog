@@ -12,6 +12,10 @@ categories:
   - 开发实践
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/threadpool-parallel-refactor.jpg"
+  alt: "线程池并行重构"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。

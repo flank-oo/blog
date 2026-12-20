@@ -12,6 +12,10 @@ categories:
   - 工具推荐
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/betterspice-intro.jpg"
+  alt: "BetterSPICE 电路仿真器界面"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。

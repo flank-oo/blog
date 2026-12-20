@@ -11,6 +11,10 @@ categories:
   - 工具配置
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/ai-note-tool-guide.jpg"
+  alt: "AI 笔记工具工作流"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。

@@ -11,6 +11,10 @@ categories:
   - 工具配置
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/go-mod-proxy.jpg"
+  alt: "Go Modules 代理配置"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。

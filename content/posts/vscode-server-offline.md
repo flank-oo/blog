@@ -12,6 +12,10 @@ categories:
   - 工具配置
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/vscode-server-offline.jpg"
+  alt: "内网离线安装 VS Code Server"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。

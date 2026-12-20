@@ -14,6 +14,10 @@ categories:
   - 技术深读
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/insar-drone.jpg"
+  alt: "低成本无人机 InSAR 系统"
+
 ---
 
 > 本文为网络资料整理。

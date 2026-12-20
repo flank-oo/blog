@@ -14,6 +14,10 @@ categories:
   - 工具教程
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/bynav-ntrip-config-guide.jpg"
+  alt: "北云接收机 NTRIP 五种差分接入方式"
+
 ---
 
 > 本文为网络资料整理。

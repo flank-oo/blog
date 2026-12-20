@@ -12,6 +12,10 @@ categories:
   - 开发环境
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/qt5-static-build.jpg"
+  alt: "Qt5 静态库编译"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。

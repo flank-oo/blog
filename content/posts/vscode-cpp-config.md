@@ -11,6 +11,10 @@ categories:
   - 工具配置
 showToc: true
 TocOpen: false
+cover:
+  image: "images/covers/vscode-cpp-config.jpg"
+  alt: "VSCode C++ 开发环境配置"
+
 ---
 
 > 本文为网络资料整理与个人实践记录。
