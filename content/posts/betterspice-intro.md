@@ -1,6 +1,6 @@
 ---
 title: "BetterSPICE：一个边画边仿真的免费 SPICE 电路仿真器"
-date: "2026-12-20"
+date: "2026-12-20T10:00:00"
 draft: false
 description: "BetterSPICE 是一款免费开源的 SPICE 电路仿真器，导线按电压着色、电流流动可视化，还能让单片机在电路里跑真实程序。本文梳理它的核心特性、精度验证与跨平台使用方式。"
 tags:

@@ -1,6 +1,6 @@
 ---
 title: "全自动编译 Qt5 静态库：从零配置 vcpkg 实战"
-date: "2026-12-19"
+date: "2026-12-19T09:05:00"
 draft: false
 description: "用 vcpkg 全自动编译 Qt5 静态库，实现静态链接、摆脱一堆 dll 依赖的完整流程与踩坑记录。"
 tags:

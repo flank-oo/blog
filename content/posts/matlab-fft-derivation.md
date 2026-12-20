@@ -1,6 +1,6 @@
 ---
 title: "Matlab fft 完整推导：变换核归一化、正负频率与横坐标物理量"
-date: "2026-12-19"
+date: "2026-12-19T09:30:00"
 draft: false
 description: "从 Matlab 2014a 的离散傅里叶变换对出发，逐步推导变换核归一化 f=k/N、频率对称 X(N-k)=X(-k) 与实际频率 f=fs·k/N。"
 tags:

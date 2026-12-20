@@ -1,6 +1,6 @@
 ---
 title: "QGIS 地图制作完全指南：从安装到立体卫星图"
-date: "2026-12-20"
+date: "2026-12-20T10:15:00"
 draft: false
 description: "一份 QGIS 实操笔记：安装与汉化、QuickMapServices 插件导入底图、XYZ Tiles 手动接高德/OSM/天地图、矢量数据符号化与标注、打印布局导出，最后用 VRT 掩膜裁剪加 PS 动感模糊做出立体地图效果。附常用在线地图 XYZ/WMTS 地址清单。"
 tags:

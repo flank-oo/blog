@@ -1,6 +1,6 @@
 ---
 title: "内网离线安装 VS Code Server 完整记录"
-date: "2026-12-19"
+date: "2026-12-19T09:15:00"
 draft: false
 description: "在无法访问外网的内网 Linux 服务器上，离线部署 VS Code Server + Remote SSH 的两种可行方法。"
 tags:

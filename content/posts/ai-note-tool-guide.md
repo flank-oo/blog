@@ -1,6 +1,6 @@
 ---
 title: "AI 笔记工具使用心得：从一键录入到 Markdown 高效输入"
-date: "2026-12-19"
+date: "2026-12-19T09:35:00"
 draft: false
 description: "整理 AI 笔记类工具的实用工作流：内容一键录入、AI 辅助创作、笔记入库，以及一份 Markdown 语法速查表。"
 tags:

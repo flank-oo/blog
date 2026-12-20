@@ -9,6 +9,9 @@ defaultContentLanguage: zh
 hasCJKLanguage: true
 locale: zh-CN
 
+# 允许带当日时间戳的文章参与列表排序，避免被当作“未来内容”剔除
+buildFuture: true
+
 theme: PaperMod
 
 # --- 站点描述（副标题）---

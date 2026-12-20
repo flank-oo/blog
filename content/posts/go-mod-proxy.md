@@ -1,6 +1,6 @@
 ---
 title: "Go Modules 代理配置：goproxy 与 GOPRIVATE 的正确姿势"
-date: "2026-12-19"
+date: "2026-12-19T09:10:00"
 draft: false
 description: "用 go env -w 配置模块代理、私有仓库与校验开关，解决国内拉包慢和私有仓库走代理的问题。"
 tags:

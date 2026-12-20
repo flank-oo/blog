@@ -1,6 +1,6 @@
 ---
 title: "北云接收机 NTRIP 配置指南：五种差分接入方式一次讲清"
-date: "2026-12-20"
+date: "2026-12-20T10:25:00"
 draft: false
 description: "把北云 GNSS 接收机接入 NTRIP 差分源的完整指南：驿唐 DTU、有人 DTU、BY_Connect 转发、接收机内置 NTRIP、STRSVR 转发五种方式的逐步配置，含千寻/六分/中国移动的参数、GGA 输出指令、串口注意事项与 LED 状态判读。"
 tags:

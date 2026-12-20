@@ -1,6 +1,6 @@
 ---
 title: "Tang Nano 20K 上手：一块 20 元 FPGA 板能做什么"
-date: "2026-12-20"
+date: "2026-12-20T10:35:00"
 draft: false
 description: "从为什么需要 FPGA 讲起，梳理 Tang Nano 20K（GOWIN GW2AR-18，20736 个 LUT4）的硬件规格、LUT 与 block RAM 的底层逻辑、完整的 FPGA 开发六步流程，以及一个开关控 LED 的最小 Verilog 示例与约束文件；最后记录 Linux 下 GOWIN IDE 的安装踩坑。"
 tags:

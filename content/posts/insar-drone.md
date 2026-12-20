@@ -1,6 +1,6 @@
 ---
 title: "1000 欧元的无人机 InSAR：从自制 FMCW 雷达到厘米级地形图"
-date: "2026-12-20"
+date: "2026-12-20T10:20:00"
 draft: false
 description: "一套业余时间搭起来的低成本无人机干涉合成孔径雷达：RTK/PPK 定位、PLL 调谐、FPGA 无损压缩、自研地面站，加上 GPGA 自聚焦与新型残差运动估计（RME），最终生成相干性 0.45+、与 lidar 相差 0.4 m RMS 的 DEM。本文梳理它的硬件改进、算法链路与实测结果。"
 tags:

@@ -1,6 +1,6 @@
 ---
 title: "Eigen 高性能使用规范：内存对齐、表达式模板与求解器选择"
-date: "2026-12-19"
+date: "2026-12-19T09:25:00"
 draft: false
 description: "从实际 coredump 和性能问题出发，整理 Eigen 的类型选择、参数传递、表达式优化、内存对齐与编译选项全套规范。"
 tags:

@@ -1,6 +1,6 @@
 ---
 title: "用线程池做并行化重构：单例与 static 变量的两个坑"
-date: "2026-12-19"
+date: "2026-12-19T09:20:00"
 draft: false
 description: "一次把串行 action 改成线程池并行的重构实录，重点剖析单例改造和 static 局部变量导致的踩内存问题。"
 tags:

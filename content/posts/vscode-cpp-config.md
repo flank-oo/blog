@@ -1,6 +1,6 @@
 ---
 title: "VSCode 搭建 C++ 开发环境：launch.json 与 tasks.json 配置详解（Windows）"
-date: "2026-12-19"
+date: "2026-12-19T09:00:00"
 draft: false
 description: "在 Windows 下用 VSCode + mingw-w64 搭建 C++ 开发环境，讲透 launch.json 与 tasks.json 的每个关键字段。"
 tags:
