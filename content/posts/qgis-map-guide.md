@@ -15,7 +15,7 @@ showToc: true
 TocOpen: false
 ---
 
-> 本文整理自站酷作者 Gillian吉莉安的 QGIS 使用指南，按原创口吻重新组织，保留了全部操作步骤与在线地图地址清单。原文链接见文末。
+> 本文为网络资料整理。
 
 做地图不一定非要写代码。QGIS 是一个免费、开源的桌面 GIS 软件，能直接把在线卫星影像、行政区划矢量数据叠在一起，符号化、标注、排版导出一套流程走完，还能把平面地图做成带立体感的成品图。这份笔记把从安装到出图的完整路径走了一遍。
 
@@ -163,11 +163,3 @@ TocOpen: false
 这条路线的价值在于**完全免费、全程可控**：QGIS 负责数据获取、叠加、符号化、排版，在线瓦片提供底图，最后 PS 补一个立体效果。从行政区划 JSON 到一张能直接放进汇报材料的卫星地图，中间没有一步需要写 GIS 代码。
 
 几个最容易踩的坑再强调一遍：汉化要勾 Override System Locale 并重启；QuickMapServices 底图不全就装 contributed pack；图层顺序决定矢量与底图谁盖谁；掩膜裁剪时那个绿色图标必须勾；动感模糊的角度和距离决定立体感的强度。
-
-## 参考
-
-- 原文：[站酷 · [QGIS]-使用指南获取地图教程](https://www.zcool.com.cn/article/ZMTYyNzk2MA==.html)（Gillian吉莉安）
-- [小沐学GIS：QGIS 安装和入门使用](https://blog.csdn.net/hhy321/article/details/136437615)
-- [QGIS 操作：中文设置](https://blog.csdn.net/weixin_45905741/article/details/137539922)
-- [在 QGIS 中导入 Google、Bing、高德等地图和卫星影像](https://blog.csdn.net/x572722344/article/details/108121725)
-- [QGIS 制图：矢量数据制图流程及导出](https://blog.csdn.net/qq_44894692/article/details/125971781)
