@@ -1,0 +1,474 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="227.39583mm"
+   height="129.5mm"
+   viewBox="0 0 227.39583 129.5"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   sodipodi:docname="pulsed_digital_block.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="1"
+     inkscape:pagecheckerboard="false"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="0.77593294"
+     inkscape:cx="441.40412"
+     inkscape:cy="126.94396"
+     inkscape:window-width="1920"
+     inkscape:window-height="1080"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     showguides="true"
+     fit-margin-top="1"
+     fit-margin-left="1"
+     fit-margin-right="1"
+     fit-margin-bottom="1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid824"
+       originx="19.770834"
+       originy="-75.479166" />
+  </sodipodi:namedview>
+  <defs
+     id="defs2">
+    <marker
+       style="overflow:visible"
+       id="Arrow1Sstart"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Sstart"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29554" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow1Send"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Send"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.2,0,0,-0.2,-1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29557" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow1Mend"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Mend"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.4,0,0,-0.4,-4,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29551" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow1Lend"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Lend"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.8,0,0,-0.8,-10,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29545" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(19.770834,-75.479164)">
+    <rect
+       style="opacity:1;fill:#feffff;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:0.504707"
+       id="rect121894"
+       width="227.54167"
+       height="129.64583"
+       x="-19.84375"
+       y="75.40625" />
+    <rect
+       style="opacity:1;fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect848"
+       width="29.10417"
+       height="42.333332"
+       x="177.27083"
+       y="79.375" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.46667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="182.03334"
+       y="89.958336"
+       id="text2084"><tspan
+         sodipodi:role="line"
+         id="tspan2082"
+         style="font-size:8.46667px;stroke-width:0.264583"
+         x="182.03334"
+         y="89.958336">DAC</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="179.9494"
+       y="100.5126"
+       id="text4740"><tspan
+         sodipodi:role="line"
+         id="tspan4738"
+         style="font-size:5.64444px;stroke-width:0.264583"
+         x="179.9494"
+         y="100.5126">2 chs</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;stroke-width:0.264583"
+         x="179.9494"
+         y="107.56815"
+         id="tspan5780">14 bits</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;stroke-width:0.264583"
+         x="179.9494"
+         y="114.6237"
+         id="tspan5782">500 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="149.83212"
+       y="103.69137"
+       id="text12714"><tspan
+         sodipodi:role="line"
+         id="tspan12712"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="149.83212"
+         y="103.69137">14 Gbps</tspan></text>
+    <rect
+       style="opacity:1;fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect121408"
+       width="29.10417"
+       height="42.333332"
+       x="177.27083"
+       y="124.35417" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.46667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="182.03333"
+       y="134.93753"
+       id="text2084-6"><tspan
+         sodipodi:role="line"
+         id="tspan2082-7"
+         style="font-size:8.46667px;stroke-width:0.264583"
+         x="182.03333"
+         y="134.93753">ADC</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="179.94937"
+       y="145.49178"
+       id="text4740-5"><tspan
+         sodipodi:role="line"
+         id="tspan4738-3"
+         style="font-size:5.64444px;stroke-width:0.264583"
+         x="179.94937"
+         y="145.49178">2 chs</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;stroke-width:0.264583"
+         x="179.94937"
+         y="152.54733"
+         id="tspan5780-5">12 bits</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:5.64444px;stroke-width:0.264583"
+         x="179.94937"
+         y="159.60287"
+         id="tspan5782-6">250 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="152.36696"
+       y="140.18633"
+       id="text12714-2"><tspan
+         sodipodi:role="line"
+         id="tspan12712-9"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="152.36696"
+         y="140.18633">6 Gbps</tspan></text>
+    <rect
+       style="fill:#feffff;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:1, 1;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect22646"
+       width="109.33966"
+       height="84.666672"
+       x="38.827007"
+       y="76.729164"
+       rx="0"
+       ry="0" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 140.40447,105.83333 h 35.01428"
+       id="path22537"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.46667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="83.853058"
+       y="85.737656"
+       id="text22749"><tspan
+         sodipodi:role="line"
+         id="tspan22747"
+         style="font-size:8.46667px;stroke-width:0.264583"
+         x="83.853058"
+         y="85.737656">FPGA</tspan></text>
+    <rect
+       style="opacity:1;fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect25124"
+       width="35.256317"
+       height="60.854168"
+       x="107.61868"
+       y="92.604164" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.46667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="118.08595"
+       y="102.25098"
+       id="text25128"><tspan
+         sodipodi:role="line"
+         id="tspan25126"
+         style="font-size:8.46667px;stroke-width:0.264583"
+         x="118.08595"
+         y="102.25098">PL</tspan></text>
+    <rect
+       style="opacity:1;fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect26968"
+       width="31.75"
+       height="60.854172"
+       x="44.118675"
+       y="92.604164" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.46667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="53.656342"
+       y="102.00694"
+       id="text26972"><tspan
+         sodipodi:role="line"
+         id="tspan26970"
+         style="font-size:8.46667px;stroke-width:0.264583"
+         x="53.656342"
+         y="102.00694">PS</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="M 176.74167,142.875 H 144.19792"
+       id="path29906"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Sstart);marker-end:url(#Arrow1Send)"
+       d="M 77.191591,111.125 H 105.83333"
+       id="path30538"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="80.161835"
+       y="135.77217"
+       id="text30584"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="80.161835"
+         y="135.77217"
+         id="tspan43940">4x64 bits</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="80.161835"
+         y="141.94579"
+         id="tspan32708">130 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="77.311745"
+       y="106.73094"
+       id="text49904"><tspan
+         sodipodi:role="line"
+         id="tspan49902"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="77.311745"
+         y="106.73094">4x8.3 Gbps</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Sstart);marker-end:url(#Arrow1Send)"
+       d="M 77.191591,116.41667 H 105.83333"
+       id="path55379"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Sstart);marker-end:url(#Arrow1Send)"
+       d="M 77.191591,121.70834 H 105.83333"
+       id="path55381"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Sstart);marker-end:url(#Arrow1Send)"
+       d="M 77.191591,127 H 105.83333"
+       id="path55383"
+       sodipodi:nodetypes="cc" />
+    <rect
+       style="opacity:1;fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect62861"
+       width="31.75"
+       height="60.854172"
+       x="-18.520834"
+       y="92.604164" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.46667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="-13.924115"
+       y="102.00694"
+       id="text62865"><tspan
+         sodipodi:role="line"
+         id="tspan62863"
+         style="font-size:8.46667px;stroke-width:0.264583"
+         x="-13.924115"
+         y="102.00694">DDR3</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Sstart);marker-end:url(#Arrow1Send)"
+       d="M 59.993674,177.8 V 154.78125"
+       id="path65106"
+       sodipodi:nodetypes="cc" />
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect65108"
+       width="47.625"
+       height="23.8125"
+       x="36.181175"
+       y="179.91667" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:8.46667px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="42.054821"
+       y="192.20938"
+       id="text65112"><tspan
+         sodipodi:role="line"
+         id="tspan65110"
+         style="font-size:8.46667px;stroke-width:0.264583"
+         x="42.054821"
+         y="192.20938">Ethernet</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:3.52778px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="81.973213"
+       y="149.36806"
+       id="text69133"><tspan
+         sodipodi:role="line"
+         id="tspan69131"
+         style="font-size:3.52778px;stroke-width:0.264583"
+         x="81.973213"
+         y="149.36806">2/4 used</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="62.152534"
+       y="171.38756"
+       id="text72669"><tspan
+         sodipodi:role="line"
+         id="tspan72667"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="62.152534"
+         y="171.38756">1 Gbps</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Sstart);marker-end:url(#Arrow1Send)"
+       d="m 14.552083,124.35417 h 27.78125"
+       id="path74765"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="14.519178"
+       y="131.02611"
+       id="text75183"><tspan
+         sodipodi:role="line"
+         id="tspan75181"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="14.519178"
+         y="131.02611">16 bits</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="14.519178"
+         y="137.19972"
+         id="tspan79785">1066 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:5.64444px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="-13.232259"
+       y="111.7748"
+       id="text75187"><tspan
+         sodipodi:role="line"
+         id="tspan75185"
+         style="font-size:5.64444px;stroke-width:0.264583"
+         x="-13.232259"
+         y="111.7748">512 MB</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.93889px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="15.498632"
+       y="120.92081"
+       id="text82230"><tspan
+         sodipodi:role="line"
+         style="font-size:4.93889px;stroke-width:0.264583"
+         x="15.498632"
+         y="120.92081"
+         id="tspan82228">17 Gbps</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="49.422638"
+       y="109.85456"
+       id="text93747"><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="49.422638"
+         y="109.85456"
+         id="tspan93749">Dual-Core</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="49.422638"
+         y="115.14622"
+         id="tspan99735">ARM</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="49.422638"
+         y="120.43788"
+         id="tspan95439">Cortex-A9</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="109.69341"
+       y="110.17735"
+       id="text101376"><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="109.69341"
+         y="110.17735"
+         id="tspan101374">Programmable</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="109.69341"
+         y="115.46902"
+         id="tspan102263">Logic</tspan></text>
+  </g>
+</svg>

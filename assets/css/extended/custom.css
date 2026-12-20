@@ -105,10 +105,18 @@ body,
    ============================================================ */
 .post-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: calc(var(--gap) * 1.4);
-    margin: calc(var(--gap) * 1.5) 0;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: calc(var(--gap) * 1.1);
+    margin: calc(var(--gap) * 0.8) 0;
 }
+/* 4 列时收紧卡片文字，避免过于拥挤 */
+.post-grid .grid-card .entry-header { padding: 10px 12px 0; }
+.post-grid .grid-card .entry-header h2 { font-size: 15px; line-height: 1.35; }
+.post-grid .grid-card .entry-content { padding: 0 12px; margin: 6px 0 8px; font-size: 12px; line-height: 1.5; }
+.post-grid .grid-card .entry-footer { padding: 0 12px 10px; font-size: 11px; }
+/* 首页信息卡与卡片墙之间的留白收紧 */
+.home-info + .post-grid,
+.home-info ~ .post-grid { margin-top: calc(var(--gap) * 0.6); }
 
 /* 卡片本体：覆盖主题 .post-entry 的边框/背景，保持 PaperMod 圆角变量 */
 .post-grid .grid-card {
@@ -132,7 +140,17 @@ body,
 .post-grid .grid-card:nth-child(4) { animation-delay: .15s; }
 .post-grid .grid-card:nth-child(5) { animation-delay: .19s; }
 .post-grid .grid-card:nth-child(6) { animation-delay: .23s; }
-.post-grid .grid-card:nth-child(n+7) { animation-delay: .27s; }
+.post-grid .grid-card:nth-child(7)  { animation-delay: .27s; }
+.post-grid .grid-card:nth-child(8)  { animation-delay: .31s; }
+.post-grid .grid-card:nth-child(9)  { animation-delay: .35s; }
+.post-grid .grid-card:nth-child(10) { animation-delay: .39s; }
+.post-grid .grid-card:nth-child(11) { animation-delay: .43s; }
+.post-grid .grid-card:nth-child(12) { animation-delay: .47s; }
+.post-grid .grid-card:nth-child(13) { animation-delay: .51s; }
+.post-grid .grid-card:nth-child(14) { animation-delay: .55s; }
+.post-grid .grid-card:nth-child(15) { animation-delay: .59s; }
+.post-grid .grid-card:nth-child(16) { animation-delay: .63s; }
+.post-grid .grid-card:nth-child(n+17) { animation-delay: .66s; }
 
 @keyframes card-in {
     from { opacity: 0; transform: translateY(14px); }
@@ -209,13 +227,19 @@ body,
 }
 .post-grid .grid-card .entry-footer span { white-space: nowrap; }
 
-/* 响应式：平板 2 列，手机 1 列 */
-@media screen and (max-width: 1100px) {
+/* 响应式：窄屏降为 3 / 2 / 1 列 */
+@media screen and (max-width: 1300px) {
+    .post-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 950px) {
     .post-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-@media screen and (max-width: 720px) {
+@media screen and (max-width: 640px) {
     .post-grid { grid-template-columns: minmax(0, 1fr); gap: var(--gap); }
     .post-grid .grid-card .entry-header h2 { font-size: 18px; }
+    .post-grid .grid-card .entry-header { padding: 14px 16px 0; }
+    .post-grid .grid-card .entry-content { padding: 0 16px; font-size: 13px; }
+    .post-grid .grid-card .entry-footer { padding: 0 16px 14px; font-size: 12px; }
 }
 
 /* 尊重减少动画偏好 */

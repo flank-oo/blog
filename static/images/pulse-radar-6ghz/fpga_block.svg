@@ -1,0 +1,728 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="254mm"
+   height="137.58333mm"
+   viewBox="0 0 254 137.58334"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   sodipodi:docname="fpga_block.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="0.77593295"
+     inkscape:cx="349.90137"
+     inkscape:cy="193.96006"
+     inkscape:window-width="1920"
+     inkscape:window-height="1040"
+     inkscape:window-x="0"
+     inkscape:window-y="40"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0">
+    <inkscape:grid
+       type="xygrid"
+       id="grid824"
+       originx="5.2916666"
+       originy="-42.333335" />
+  </sodipodi:namedview>
+  <defs
+     id="defs2">
+    <marker
+       style="overflow:visible"
+       id="Arrow1Send"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Send"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.2,0,0,-0.2,-1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29557" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker1457"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Send"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.2,0,0,-0.2,-1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path1455" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow1Sstart"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Sstart"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29554" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="Arrow1Send-6"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Send"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.2,0,0,-0.2,-1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path29557-2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker16292"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Sstart"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path16290" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker16296"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Send"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.2,0,0,-0.2,-1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path16294" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker16300"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Sstart"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path16298" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker16304"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Send"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.2,0,0,-0.2,-1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path16302" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker16308"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Sstart"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(0.2,0,0,0.2,1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path16306" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker16312"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow1Send"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-0.2,0,0,-0.2,-1.2,0)"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:1pt"
+         d="M 0,0 5,-5 -12.5,0 5,5 Z"
+         id="path16310" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(5.2916675,-42.333324)">
+    <rect
+       style="fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.799999;stroke-miterlimit:4;stroke-dasharray:none"
+       id="rect79761"
+       width="254"
+       height="137.58333"
+       x="-5.2916675"
+       y="42.333324" />
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect101864"
+       width="30.427086"
+       height="34.395828"
+       x="79.375"
+       y="132.29166" />
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect47249"
+       width="39.687489"
+       height="11.90626"
+       x="121.70836"
+       y="132.29164" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="129.08096"
+       y="139.51869"
+       id="text47253"><tspan
+         sodipodi:role="line"
+         id="tspan47251"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="129.08096"
+         y="139.51869">DAC serdes</tspan></text>
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect65667"
+       width="39.687492"
+       height="26.458336"
+       x="79.374985"
+       y="87.364868" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="84.767075"
+       y="94.26796"
+       id="text65671"><tspan
+         sodipodi:role="line"
+         id="tspan65669"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="84.767075"
+         y="94.26796">Pulse timing</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="84.767075"
+         y="99.559624"
+         id="tspan39674" /></text>
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect92059"
+       width="39.687489"
+       height="11.90626"
+       x="121.70832"
+       y="54.239574" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="128.83008"
+       y="61.420689"
+       id="text92063"><tspan
+         sodipodi:role="line"
+         id="tspan92061"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="128.83008"
+         y="61.420689">ADC serdes</tspan></text>
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect58557"
+       width="34.395832"
+       height="18.520838"
+       x="29.10417"
+       y="87.312485" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="32.322803"
+       y="93.090027"
+       id="text58563"><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="32.322803"
+         y="93.090027"
+         id="tspan71801">AXI registers</tspan></text>
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect72099"
+       width="42.33334"
+       height="10.530954"
+       x="29.104158"
+       y="113.77083" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="85.300301"
+       y="137.47696"
+       id="text4827"><tspan
+         sodipodi:role="line"
+         id="tspan4825"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="85.300301"
+         y="137.47696">DAC </tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="85.300301"
+         y="141.7103"
+         id="tspan9646">sample</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="85.300301"
+         y="145.94362"
+         id="tspan5605">memory</tspan></text>
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect6259"
+       width="21.166672"
+       height="13.229172"
+       x="29.10416"
+       y="52.91666" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="33.1586"
+       y="58.407825"
+       id="text6265"><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="33.1586"
+         y="58.407825"
+         id="tspan6263">ADC</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="33.1586"
+         y="62.641155"
+         id="tspan7117">DMA</tspan></text>
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect7815"
+       width="21.166672"
+       height="13.229172"
+       x="27.781254"
+       y="132.29166" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="31.835695"
+       y="137.78284"
+       id="text7821"><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="31.835695"
+         y="137.78284"
+         id="tspan7817">DAC</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="31.835695"
+         y="142.01617"
+         id="tspan7819">DMA</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="M 48.947923,137.58333 H 78.052082"
+       id="path11392"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 109.80208,137.58332 h 10.58333"
+       id="path11474"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="78.625366"
+       y="171.85042"
+       id="text13793"><tspan
+         sodipodi:role="line"
+         id="tspan13791"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="78.625366"
+         y="171.85042">4 samples @ 250 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="170.02687"
+       y="138.82048"
+       id="text17740"><tspan
+         sodipodi:role="line"
+         id="tspan17738"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="170.02687"
+         y="138.82048">2 samples @ 500 MHz</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 161.39583,137.58332 h 6.61459"
+       id="path17742"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 169.33334,59.531244 h -6.61459"
+       id="path21002"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="170.12923"
+       y="60.953411"
+       id="text21006"><tspan
+         sodipodi:role="line"
+         id="tspan21004"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="170.12923"
+         y="60.953411">2 samples @ 250 MHz</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 121.70833,59.531247 -11.90625,0"
+       id="path23984"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="79.922729"
+       y="50.190128"
+       id="text23988"><tspan
+         sodipodi:role="line"
+         id="tspan23986"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="79.922729"
+         y="50.190128">4 samples @ 125 MHz</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.82222px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="83.799896"
+       y="99.20137"
+       id="text44897"><tspan
+         sodipodi:role="line"
+         id="tspan44895"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="83.799896"
+         y="99.20137">- Precise control of</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="83.799896"
+         y="102.72915"
+         id="tspan44899">other blocks</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="83.799896"
+         y="106.25692"
+         id="tspan44901">- Triggered with write </tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="83.799896"
+         y="109.7847"
+         id="tspan44903">to AXI register</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.82222px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="31.618196"
+       y="99.022141"
+       id="text51065"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="31.618196"
+         y="99.022141"
+         id="tspan51063">- Memory mapped</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="31.618196"
+         y="102.54992"
+         id="tspan53482">registers on ARM CPU</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 19.843747,137.58333 h 6.614585"
+       id="path56189"
+       sodipodi:nodetypes="cc"
+       inkscape:transform-center-x="10.897502"
+       inkscape:transform-center-y="-1.4180925" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="M 29.104167,59.531252 H 22.489582"
+       id="path56191"
+       sodipodi:nodetypes="cc"
+       inkscape:transform-center-x="-10.897502"
+       inkscape:transform-center-y="1.4180925" />
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect59559"
+       width="21.166666"
+       height="89.958336"
+       x="-8.9999997e-07"
+       y="52.91666" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="6.8848391"
+       y="59.971352"
+       id="text59662"><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="6.8848391"
+         y="59.971352"
+         id="tspan59660">PS</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="5.8322878"
+       y="70.905525"
+       id="text63068"><tspan
+         sodipodi:role="line"
+         id="tspan63066"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="5.8322878"
+         y="70.905525">Dual</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="5.8322878"
+         y="76.197189"
+         id="tspan63070">core</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="5.8322878"
+         y="81.488846"
+         id="tspan63072">ARM</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="5.8322878"
+         y="86.78051"
+         id="tspan63074">CPU</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Sstart);marker-end:url(#Arrow1Send)"
+       d="m 22.489583,97.895822 h 5.291666"
+       id="path64333"
+       sodipodi:nodetypes="cc"
+       inkscape:transform-center-x="10.897502"
+       inkscape:transform-center-y="-1.4180925" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.82222px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="32.470596"
+       y="118.68388"
+       id="text65731"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="32.470596"
+         y="118.68388"
+         id="tspan139818">Clock generator, ADC,</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="32.470596"
+         y="122.21166"
+         id="tspan145592">DAC, PLL, SPI interfaces</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#Arrow1Sstart);marker-end:url(#Arrow1Send)"
+       d="m 46.302083,107.15624 v 5.29166"
+       id="path67448"
+       sodipodi:nodetypes="cc"
+       inkscape:transform-center-x="-1.4180926"
+       inkscape:transform-center-y="-10.897503" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="M 63.499999,97.895822 H 78.052083"
+       id="path67540"
+       sodipodi:nodetypes="cc" />
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect67732"
+       width="47.624992"
+       height="26.458338"
+       x="130.96877"
+       y="87.312485" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="143.27821"
+       y="93.231888"
+       id="text67736"><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="143.27821"
+         y="93.231888"
+         id="tspan67734">RF safety</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.82222px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="133.94856"
+       y="97.948761"
+       id="text67742"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="133.94856"
+         y="97.948761"
+         id="tspan67740">- Sanity check for external IOs</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="133.94856"
+         y="101.47654"
+         id="tspan124018">- Makes sure that PA doesn't</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="133.94856"
+         y="105.00431"
+         id="tspan70178">transmit into closed</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="133.94856"
+         y="108.53209"
+         id="tspan73366">T/R switch</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 119.0625,97.895822 h 10.58333"
+       id="path80348"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:3.52778px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="193.27386"
+       y="96.802055"
+       id="text80495"><tspan
+         sodipodi:role="line"
+         style="font-size:3.52778px;stroke-width:0.264583"
+         x="193.27386"
+         y="96.802055"
+         id="tspan80493">RF switch state, LNA enable,</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:3.52778px;stroke-width:0.264583"
+         x="193.27386"
+         y="101.21178"
+         id="tspan103412">PA enable, DAC enable, ...</tspan></text>
+    <rect
+       style="fill:#e8eff9;fill-opacity:1;stroke:#4d4754;stroke-width:0.5;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1"
+       id="rect92175"
+       width="29.104168"
+       height="26.458336"
+       x="79.374992"
+       y="52.91666" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:4.23333px;line-height:1;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="85.801949"
+       y="58.062962"
+       id="text92181"><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="85.801949"
+         y="58.062962"
+         id="tspan93142">ADC</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:4.23333px;stroke-width:0.264583"
+         x="85.801949"
+         y="62.296291"
+         id="tspan93140">buffer</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="M 79.374999,59.531242 H 51.699113"
+       id="path101866"
+       sodipodi:nodetypes="cc" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.82222px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="80.80938"
+       y="67.183418"
+       id="text109829"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="80.80938"
+         y="67.183418"
+         id="tspan109827">- FIFO</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="80.80938"
+         y="70.711197"
+         id="tspan110661">- Discards samples</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="80.80938"
+         y="74.238968"
+         id="tspan110663">when sweep is not</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="80.80938"
+         y="77.766747"
+         id="tspan110665">active</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:2.82222px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="81.472672"
+       y="149.90498"
+       id="text111690"><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="81.472672"
+         y="149.90498"
+         id="tspan111688">- Stores samples</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="81.472672"
+         y="153.43275"
+         id="tspan113909">of the transmitted</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="81.472672"
+         y="156.96054"
+         id="tspan113911">waveform</tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="81.472672"
+         y="160.48831"
+         id="tspan122214">-Sends samples </tspan><tspan
+         sodipodi:role="line"
+         style="font-size:2.82222px;stroke-width:0.264583"
+         x="81.472672"
+         y="164.01608"
+         id="tspan136341">when triggered</tspan></text>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 178.59375,97.895822 h 10.58333"
+       id="path128481"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="M 95.249999,87.312494 V 80.697911"
+       id="path130145"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.8;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow1Send)"
+       d="m 95.249999,113.77083 v 17.19791"
+       id="path130322"
+       sodipodi:nodetypes="cc" />
+  </g>
+</svg>
