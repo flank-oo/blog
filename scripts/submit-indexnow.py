@@ -66,12 +66,17 @@ def check_key(opener):
         return False, str(e)
 
 
-def urls_from_sitemap(path=LOCAL_SITEMAP):
-    """从本地生成的 sitemap.xml 提取所有 URL。"""
-    if not os.path.isfile(path):
-        print(f"[错误] 找不到 {path}，请先运行 hugo 构建。", file=sys.stderr)
+def urls_from_sitemap(opener, path=LOCAL_SITEMAP):
+    """从 sitemap 提取 URL：本地优先，不存在则读线上（适配 GitHub Actions）。"""
+    try:
+        if os.path.isfile(path):
+            text = open(path, encoding="utf-8").read()
+        else:
+            resp = opener.open(SITEMAP, timeout=60)
+            text = resp.read().decode("utf-8", "replace")
+    except Exception as e:
+        print(f"[错误] 无法读取 sitemap: {e}", file=sys.stderr)
         sys.exit(1)
-    text = open(path, encoding="utf-8").read()
     urls = re.findall(r"<loc>([^<]+)</loc>", text)
     return [u.strip() for u in urls if u.strip()]
 
@@ -113,12 +118,21 @@ def main():
     ap.add_argument("--all-endpoints", action="store_true", help="同时推送到各引擎独立端点")
     ap.add_argument("--dry-run", action="store_true", help="只打印不提交")
     ap.add_argument("--no-proxy", action="store_true", help="不走代理")
+    ap.add_argument("--wait-key", type=int, default=0, help="key 未生效时等待秒数，0 表示不等待")
     args = ap.parse_args()
 
     opener = make_opener(not args.no_proxy)
 
-    # key 校验：线上不可访问会导致 403，必须先确认。
+    # key 校验：线上不可访问会导致 403，必须先确认。部署后可能有延迟，支持等待重试。
     ok, detail = check_key(opener)
+    if not ok and args.wait_key > 0:
+        waited = 0
+        while waited < args.wait_key:
+            time.sleep(10)
+            waited += 10
+            ok, detail = check_key(opener)
+            if ok:
+                break
     print(f"[key] {KEY_LOCATION} -> {'可访问' if ok else '不可访问'} ({detail[:60]})")
     if not ok:
         print("[错误] key 文件不可访问或内容不匹配，请先部署并等待 Pages 生效。", file=sys.stderr)
@@ -132,7 +146,7 @@ def main():
     elif args.urls:
         urls = urls_from_file(args.urls)
     else:
-        urls = urls_from_sitemap()
+        urls = urls_from_sitemap(opener)
 
     # 只保留本站 host 下的 URL，避免 422
     urls = [u for u in urls if HOST in urllib.parse.urlparse(u).netloc]

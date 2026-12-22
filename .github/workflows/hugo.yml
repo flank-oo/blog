@@ -68,3 +68,11 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      - name: Checkout for notify script
+        uses: actions/checkout@v4
+
+      - name: Notify search engines via IndexNow
+        run: |
+          python scripts/submit-indexnow.py --no-proxy --all-endpoints --wait-key 120 || \
+          echo "::warning::IndexNow submission failed; site still live, will retry next push."
