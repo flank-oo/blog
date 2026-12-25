@@ -41,9 +41,11 @@ GLOBAL_ENDPOINT = "https://api.indexnow.org/indexnow"
 ENGINE_ENDPOINTS = [
     "https://www.bing.com/indexnow",
     "https://yandex.com/indexnow",
-    "https://seznam.cz/indexnow",
-    "https://indexnow.naver.com/indexnow",
-    "https://yep.com/indexnow",
+    "https://search.seznam.cz/indexnow",
+    "https://searchadvisor.naver.com/indexnow",
+    "https://indexnow.yep.com/indexnow",
+    "https://web-static.archive.org/indexnow",
+    "https://indexnow.amazonbot.amazon/indexnow",
 ]
 
 
